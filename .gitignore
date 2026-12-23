@@ -1,13 +1,8 @@
-/bower_components/
-/node_modules/
-/.pulp-cache/
-/output/
-/generated-docs/
+node_modules/
 /test/awesome-json-results/
-/.psc*
-/.purs*
-/.psa*
 npm-debug.log
+yarn.lock
+shrinkwrap.yaml
 test/csharp/QuickType.cs
 test/golang/quicktype.go
 test/golang/schema.json
@@ -15,8 +10,13 @@ test/golang/schema-from-schema.json
 test/elm/elm-stuff/
 test/elm/elm.js
 test/elm/QuickType.elm
+test/fixtures/cjson/deps/
 test/fixtures/rust/target
 test/fixtures/java/target
+test/fixtures/java-lombok/target
+
+packages/*/dist
+packages/*/node_modules
 
 *.log
 /test/elm/libsysconfcpus/
@@ -27,3 +27,10 @@ test/fixtures/objective-c/quicktype
 *.xcbkptlist
 *.xcuserstate
 /bin
+/.node-persist
+/.vs
+.idea
+.DS_Store
+/.bsp
+.metals
+.scala-build

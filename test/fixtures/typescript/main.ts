@@ -6,8 +6,13 @@ const process = require("process");
 
 const sample = process.argv[2];
 const json = fs.readFileSync(sample);
+const input = process.env.QUICKTYPE_RAW_TYPE === "any" ? JSON.parse(json) : json;
 
-let value = TopLevel.Convert.toTopLevel(json);
-let backToJson = TopLevel.Convert.topLevelToJson(value);
+const value = TopLevel.Convert.toTopLevel(input);
+const backToJson = TopLevel.Convert.topLevelToJson(value);
 
-console.log(backToJson);
+console.log(
+    process.env.QUICKTYPE_RAW_TYPE === "any"
+        ? JSON.stringify(backToJson)
+        : backToJson,
+);

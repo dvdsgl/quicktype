@@ -78,6 +78,13 @@
             ],
             "title": "union_Any"
         },
+        "ArrayNode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "ArrayNode" }
+            ],
+            "title": "union_ArrayNode"
+        },
         "array": {
             "oneOf": [
                 { "type": "number" },
@@ -211,6 +218,13 @@
             ],
             "title": "union_boolean"
         },
+        "BooleanNode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "BooleanNode" }
+            ],
+            "title": "union_BooleanNode"
+        },
         "break": {
             "oneOf": [
                 { "type": "number" },
@@ -238,6 +252,13 @@
                 { "type": "object", "additionalProperties": false, "title": "byte" }
             ],
             "title": "union_byte"
+        },
+        "Calendar": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Calendar" }
+            ],
+            "title": "union_Calendar"
         },
         "case": {
             "oneOf": [
@@ -302,6 +323,13 @@
             ],
             "title": "union_Class"
         },
+        "clone": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "clone" }
+            ],
+            "title": "union_clone"
+        },
         "co_await": {
             "oneOf": [
                 { "type": "number" },
@@ -322,6 +350,27 @@
                 { "type": "object", "additionalProperties": false, "title": "co_yield" }
             ],
             "title": "union_co_yield"
+        },
+        "Codable": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Codable" }
+            ],
+            "title": "union_Codable"
+        },
+        "CodingKey": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "CodingKey" }
+            ],
+            "title": "union_CodingKey"
+        },
+        "CodingKeys": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "CodingKeys" }
+            ],
+            "title": "union_CodingKeys"
         },
         "compl": {
             "oneOf": [
@@ -400,6 +449,13 @@
             ],
             "title": "union_converter"
         },
+        "CultureInfo": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "CultureInfo" }
+            ],
+            "title": "union_CultureInfo"
+        },
         "date": {
             "oneOf": [
                 { "type": "number" },
@@ -413,6 +469,41 @@
                 { "type": "object", "additionalProperties": false, "title": "date_parse_handling" }
             ],
             "title": "union_date_parse_handling"
+        },
+        "DateFormatter": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "DateFormatter" }
+            ],
+            "title": "union_DateFormatter"
+        },
+        "DateOnly": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "DateOnly" }
+            ],
+            "title": "union_DateOnly"
+        },
+        "DateOnlyConverter": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "DateOnlyConverter" }
+            ],
+            "title": "union_DateOnlyConverter"
+        },
+        "DateTime": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "DateTime" }
+            ],
+            "title": "union_DateTime"
+        },
+        "DateTimeStyles": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "DateTimeStyles" }
+            ],
+            "title": "union_DateTimeStyles"
         },
         "debugger": {
             "oneOf": [
@@ -435,6 +526,13 @@
             ],
             "title": "union_declare"
         },
+        "DeserializationFeature": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "DeserializationFeature" }
+            ],
+            "title": "union_DeserializationFeature"
+        },
         "decltype": {
             "oneOf": [
                 { "type": "number" },
@@ -448,6 +546,20 @@
                 { "type": "object", "additionalProperties": false, "title": "decode_string" }
             ],
             "title": "union_decode_string"
+        },
+        "Decoder": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Decoder" }
+            ],
+            "title": "union_Decoder"
+        },
+        "DecodingError": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "DecodingError" }
+            ],
+            "title": "union_DecodingError"
         },
         "def": {
             "oneOf": [
@@ -533,6 +645,13 @@
             ],
             "title": "union_double"
         },
+        "DoubleNode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "DoubleNode" }
+            ],
+            "title": "union_DoubleNode"
+        },
         "dynamic": {
             "oneOf": [
                 { "type": "number" },
@@ -568,12 +687,40 @@
             ],
             "title": "union_encode_quick_type"
         },
+        "Encoder": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Encoder" }
+            ],
+            "title": "union_Encoder"
+        },
         "enum": {
             "oneOf": [
                 { "type": "number" },
                 { "type": "object", "additionalProperties": false, "title": "enum" }
             ],
             "title": "union_enum"
+        },
+        "EnumValues": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "EnumValues" }
+            ],
+            "title": "union_EnumValues"
+        },
+        "Equatable": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Equatable" }
+            ],
+            "title": "union_Equatable"
+        },
+        "equalityContract": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "equalityContract" }
+            ],
+            "title": "union_equalityContract"
         },
         "event": {
             "oneOf": [
@@ -708,6 +855,13 @@
             ],
             "title": "union_foreach"
         },
+        "FormatException": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "FormatException" }
+            ],
+            "title": "union_FormatException"
+        },
         "friend": {
             "oneOf": [
                 { "type": "number" },
@@ -721,6 +875,13 @@
                 { "type": "object", "additionalProperties": false, "title": "from" }
             ],
             "title": "union_from"
+        },
+        "from_dict": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "from_dict" }
+            ],
+            "title": "union_from_dict"
         },
         "from_json": {
             "oneOf": [
@@ -777,6 +938,27 @@
                 { "type": "object", "additionalProperties": false, "title": "guard" }
             ],
             "title": "union_guard"
+        },
+        "Hashable": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Hashable" }
+            ],
+            "title": "union_Hashable"
+        },
+        "hashCode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "hashCode" }
+            ],
+            "title": "union_hashCode"
+        },
+        "Hasher": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Hasher" }
+            ],
+            "title": "union_Hasher"
         },
         "hasOwnProperty": {
             "oneOf": [
@@ -883,6 +1065,13 @@
             ],
             "title": "union_int"
         },
+        "IntNode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "IntNode" }
+            ],
+            "title": "union_IntNode"
+        },
         "interface": {
             "oneOf": [
                 { "type": "number" },
@@ -896,6 +1085,20 @@
                 { "type": "object", "additionalProperties": false, "title": "internal" }
             ],
             "title": "union_internal"
+        },
+        "IsoDateTimeOffsetConverter": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "IsoDateTimeOffsetConverter" }
+            ],
+            "title": "union_IsoDateTimeOffsetConverter"
+        },
+        "iterable": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "iterable" }
+            ],
+            "title": "union_iterable"
         },
         "is": {
             "oneOf": [
@@ -960,6 +1163,83 @@
             ],
             "title": "union_json_writer"
         },
+        "JSONAny": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JSONAny" }
+            ],
+            "title": "union_JSONAny"
+        },
+        "JSONCodingKey": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JSONCodingKey" }
+            ],
+            "title": "union_JSONCodingKey"
+        },
+        "JSONDecoder": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JSONDecoder" }
+            ],
+            "title": "union_JSONDecoder"
+        },
+        "JSONEncoder": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JSONEncoder" }
+            ],
+            "title": "union_JSONEncoder"
+        },
+        "JsonException": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JsonException" }
+            ],
+            "title": "union_JsonException"
+        },
+        "JsonGenerator": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JsonGenerator" }
+            ],
+            "title": "union_JsonGenerator"
+        },
+        "JsonNode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JsonNode" }
+            ],
+            "title": "union_JsonNode"
+        },
+        "JSONNull": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JSONNull" }
+            ],
+            "title": "union_JSONNull"
+        },
+        "JsonParser": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JsonParser" }
+            ],
+            "title": "union_JsonParser"
+        },
+        "JsonReader": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JsonReader" }
+            ],
+            "title": "union_JsonReader"
+        },
+        "JsonTokenType": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "JsonTokenType" }
+            ],
+            "title": "union_JsonTokenType"
+        },
         "lambda": {
             "oneOf": [
                 { "type": "number" },
@@ -995,6 +1275,27 @@
             ],
             "title": "union_list"
         },
+        "LocalDate": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "LocalDate" }
+            ],
+            "title": "union_LocalDate"
+        },
+        "LongNode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "LongNode" }
+            ],
+            "title": "union_LongNode"
+        },
+        "Locale": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Locale" }
+            ],
+            "title": "union_Locale"
+        },
         "lock": {
             "oneOf": [
                 { "type": "number" },
@@ -1015,6 +1316,20 @@
                 { "type": "object", "additionalProperties": false, "title": "map" }
             ],
             "title": "union_map"
+        },
+        "MarshalJSON": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "MarshalJSON" }
+            ],
+            "title": "union_MarshalJSON"
+        },
+        "MapEntry": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "MapEntry" }
+            ],
+            "title": "union_MapEntry"
         },
         "metadata_property_handling": {
             "oneOf": [
@@ -1079,6 +1394,13 @@
             ],
             "title": "union_nil"
         },
+        "NullNode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "NullNode" }
+            ],
+            "title": "union_NullNode"
+        },
         "NO": {
             "oneOf": [
                 { "type": "number" },
@@ -1128,6 +1450,20 @@
             ],
             "title": "union_nonmutating"
         },
+        "NSObject": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "NSObject" }
+            ],
+            "title": "union_NSObject"
+        },
+        "noSuchMethod": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "noSuchMethod" }
+            ],
+            "title": "union_noSuchMethod"
+        },
         "not": {
             "oneOf": [
                 { "type": "number" },
@@ -1141,6 +1477,13 @@
                 { "type": "object", "additionalProperties": false, "title": "not_eq" }
             ],
             "title": "union_not_eq"
+        },
+        "NSError": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "NSError" }
+            ],
+            "title": "union_NSError"
         },
         "NSString": {
             "oneOf": [
@@ -1183,6 +1526,48 @@
                 { "type": "object", "additionalProperties": false, "title": "object" }
             ],
             "title": "union_object"
+        },
+        "OffsetDateTime": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "OffsetDateTime" }
+            ],
+            "title": "union_OffsetDateTime"
+        },
+        "OffsetTime": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "OffsetTime" }
+            ],
+            "title": "union_OffsetTime"
+        },
+        "ObjectNode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "ObjectNode" }
+            ],
+            "title": "union_ObjectNode"
+        },
+        "ObjectMapper": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "ObjectMapper" }
+            ],
+            "title": "union_ObjectMapper"
+        },
+        "ObjectReader": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "ObjectReader" }
+            ],
+            "title": "union_ObjectReader"
+        },
+        "ObjectWriter": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "ObjectWriter" }
+            ],
+            "title": "union_ObjectWriter"
         },
         "of": {
             "oneOf": [
@@ -1310,6 +1695,13 @@
             ],
             "title": "union_printf"
         },
+        "printMembers": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "printMembers" }
+            ],
+            "title": "union_printMembers"
+        },
         "private": {
             "oneOf": [
                 { "type": "number" },
@@ -1379,6 +1771,13 @@
                 { "type": "object", "additionalProperties": false, "title": "ref" }
             ],
             "title": "union_ref"
+        },
+        "RegExp": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "RegExp" }
+            ],
+            "title": "union_RegExp"
         },
         "register": {
             "oneOf": [
@@ -1457,6 +1856,20 @@
             ],
             "title": "union_right"
         },
+        "runtimeType": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "runtimeType" }
+            ],
+            "title": "union_runtimeType"
+        },
+        "s": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "s" }
+            ],
+            "title": "union_s"
+        },
         "sbyte": {
             "oneOf": [
                 { "type": "number" },
@@ -1492,6 +1905,13 @@
             ],
             "title": "union_Self"
         },
+        "Serializable": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Serializable" }
+            ],
+            "title": "union_Serializable"
+        },
         "self": {
             "oneOf": [
                 { "type": "number" },
@@ -1499,12 +1919,61 @@
             ],
             "title": "union_self"
         },
+        "Sendable": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Sendable" }
+            ],
+            "title": "union_Sendable"
+        },
         "serialize": {
             "oneOf": [
                 { "type": "number" },
                 { "type": "object", "additionalProperties": false, "title": "serialize" }
             ],
             "title": "union_serialize"
+        },
+        "SerialName": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "SerialName" }
+            ],
+            "title": "union_SerialName"
+        },
+        "KSerializer": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "KSerializer" }
+            ],
+            "title": "union_KSerializer"
+        },
+        "PrimitiveKind": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "PrimitiveKind" }
+            ],
+            "title": "union_PrimitiveKind"
+        },
+        "SerialDescriptor": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "SerialDescriptor" }
+            ],
+            "title": "union_SerialDescriptor"
+        },
+        "SerializationFeature": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "SerializationFeature" }
+            ],
+            "title": "union_SerializationFeature"
+        },
+        "SerializerProvider": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "SerializerProvider" }
+            ],
+            "title": "union_SerializerProvider"
         },
         "set": {
             "oneOf": [
@@ -1527,6 +1996,13 @@
             ],
             "title": "union_signed"
         },
+        "SimpleModule": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "SimpleModule" }
+            ],
+            "title": "union_SimpleModule"
+        },
         "sizeof": {
             "oneOf": [
                 { "type": "number" },
@@ -1540,6 +2016,13 @@
                 { "type": "object", "additionalProperties": false, "title": "stackalloc" }
             ],
             "title": "union_stackalloc"
+        },
+        "Standards": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Standards" }
+            ],
+            "title": "union_Standards"
         },
         "static": {
             "oneOf": [
@@ -1561,6 +2044,20 @@
                 { "type": "object", "additionalProperties": false, "title": "static_cast" }
             ],
             "title": "union_static_cast"
+        },
+        "StdDeserializer": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "StdDeserializer" }
+            ],
+            "title": "union_StdDeserializer"
+        },
+        "StdSerializer": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "StdSerializer" }
+            ],
+            "title": "union_StdSerializer"
         },
         "strictfp": {
             "oneOf": [
@@ -1646,6 +2143,13 @@
             ],
             "title": "union_this"
         },
+        "TextNode": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "TextNode" }
+            ],
+            "title": "union_TextNode"
+        },
         "thread_local": {
             "oneOf": [
                 { "type": "number" },
@@ -1667,6 +2171,27 @@
             ],
             "title": "union_throws"
         },
+        "TimeOnly": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "TimeOnly" }
+            ],
+            "title": "union_TimeOnly"
+        },
+        "TimeOnlyConverter": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "TimeOnlyConverter" }
+            ],
+            "title": "union_TimeOnlyConverter"
+        },
+        "TimeZone": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "TimeZone" }
+            ],
+            "title": "union_TimeZone"
+        },
         "to_json": {
             "oneOf": [
                 { "type": "number" },
@@ -1680,6 +2205,20 @@
                 { "type": "object", "additionalProperties": false, "title": "top_level" }
             ],
             "title": "union_top_level"
+        },
+        "toString": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "toString" }
+            ],
+            "title": "union_toString"
+        },
+        "to_dict": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "to_dict" }
+            ],
+            "title": "union_to_dict"
         },
         "transient": {
             "oneOf": [
@@ -1793,6 +2332,20 @@
             ],
             "title": "union_union"
         },
+        "UnmarshalJSON": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "UnmarshalJSON" }
+            ],
+            "title": "union_UnmarshalJSON"
+        },
+        "UseSerializers": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "UseSerializers" }
+            ],
+            "title": "union_UseSerializers"
+        },
         "unowned": {
             "oneOf": [
                 { "type": "number" },
@@ -1827,6 +2380,27 @@
                 { "type": "object", "additionalProperties": false, "title": "using" }
             ],
             "title": "union_using"
+        },
+        "Utf8JsonReader": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Utf8JsonReader" }
+            ],
+            "title": "union_Utf8JsonReader"
+        },
+        "Utf8JsonWriter": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "Utf8JsonWriter" }
+            ],
+            "title": "union_Utf8JsonWriter"
+        },
+        "UUID": {
+            "oneOf": [
+                { "type": "number" },
+                { "type": "object", "additionalProperties": false, "title": "UUID" }
+            ],
+            "title": "union_UUID"
         },
         "var": {
             "oneOf": [
